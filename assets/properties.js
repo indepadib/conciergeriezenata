@@ -52,18 +52,6 @@ window.ZENATA_PROPERTIES = [
     bookingUrl: ""
   },
   {
-    title: "Appartement géré Zenata 5",
-    location: "Zenata / Casablanca-Est",
-    description: "Bien représenté par Conciergerie Zenata avec une approche orientée occupation et qualité.",
-    image: "",
-    guests: 4,
-    bedrooms: 1,
-    beds: 2,
-    rating: "5.0",
-    airbnbUrl: "https://www.airbnb.fr/rooms/1575559927018785924",
-    bookingUrl: ""
-  },
-  {
     title: "Location courte durée Zenata 6",
     location: "Zenata Éco-Cité",
     description: "Appartement visible sur Airbnb, suivi et préparé pour une expérience voyageur soignée.",

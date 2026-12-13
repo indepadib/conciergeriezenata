@@ -488,45 +488,67 @@ h1.hero-title{font-size:clamp(36px,5vw,64px); line-height:1.06; letter-spacing:.
 @media(max-width:640px){.properties-grid{grid-template-columns:1fr}}
 
   </style>
-<style>img{max-width:100%;height:auto}</style></head>
+<style>
+img{max-width:100%;height:auto}
+.hero.stay-front{display:block;min-height:0;background:#f5f1e6;overflow:hidden}
+.hero.stay-front::before,.hero.stay-front::after{display:none}
+.stay-front .stay-grid{display:grid;grid-template-columns:1fr .9fr;gap:clamp(20px,4vw,64px);align-items:center;padding-block:clamp(24px,6vw,74px)}
+.stay-front .stay-copy{position:relative;z-index:2;min-width:0;max-width:39rem}
+.stay-front .stay-kicker{color:#285346;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+.stay-front h1{color:#14362d;text-shadow:none;font:700 clamp(2.15rem,6vw,4.4rem)/1.04 Georgia,serif;letter-spacing:-.025em}
+.stay-front p{color:#294e43;text-shadow:none}
+.stay-front .stay-primary{min-height:44px;background:#164c3d;box-shadow:none}
+.stay-front .owners{font-size:.9rem;margin:16px 0 0}
+.stay-front .owners a{color:#154338;font-weight:750;text-underline-offset:3px}
+.stay-front .stay-photo{margin:0;min-width:0}
+.stay-front .stay-photo img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 54%;border-radius:18px}
+.stay-front figcaption{font-size:.8rem;color:#324a43;margin-top:8px}
+.service-columns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:14px}
+.service-columns>.card{min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px){.service-columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.contact-columns{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px}
+.contact-columns>*{min-width:0}
+.contact-columns a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:760px){.contact-columns{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.stay-front .stay-grid{grid-template-columns:1fr;gap:20px}.stay-front .stay-photo img{aspect-ratio:4/3}header .nav{flex-wrap:wrap;gap:4px;padding-block:6px}header nav{margin-left:0;gap:2px}header nav a{font-size:.78rem;padding:4px 7px}}
+</style></head>
 <body class="no-js">
 <header>
 <div class="container nav">
 <div class="brand">
 <!-- IMPORTANT: place le fichier dans le même dossier que cette page -->
-<img alt="Conciergerie Zenata" onerror="this.style.display='none'" src="logo/conciergerie zenata.png"/>
-<!-- <span>Conciergerie Zenata</span> -->
+<img alt="" src="/logo/logo_dore_picto.png" width="42" height="42"/>
+<span>Conciergerie Zenata</span>
 </div>
 <nav>
 <a href="#services">Services</a>
 <a href="#biens">Biens</a>
+<a href="/sejour-zenata/?utm_source=site">Trouver un logement</a>
 <a href="#process">Processus</a>
 <a href="#offer">Offre</a>
 <a href="blog/index.html">Blog</a>
-<a class="cta" href="simulateur.html" >Faire une simulation</a>
+<a class="cta secondary" href="simulateur.html" >Faire une simulation</a>
 </nav>
 </div>
 </header>
-<section class="hero" style="position:relative;min-height:72vh;display:grid;align-items:end">
-<img alt="Zenata éco‑cité" class="hero-bg" src="https://www.reichen-robert.fr/files/project/3/_sizes/1440_project_2268_image_fr.jpg">
-<div class="hero-overlay"></div>
-<div class="container" style="position:relative;z-index:2;padding-bottom:clamp(32px,8vw,72px)">
-<span class="pill reveal">Service premium à Zenata</span>
-<h1 class="reveal" style="font-size:clamp(32px,5vw,64px);line-height:1.05;margin:.6rem 0 1rem;color:#fff">
-      Maximisez vos revenus locatifs<br/>en toute sérénité
-    </h1>
-<p class="reveal" style="max-width:760px;color:#eef6f5;font-size:clamp(16px,2.2vw,20px)">
-      On gère A→Z : tarification dynamique, invités, ménage hôtelier &amp; maintenance. Vous encaissez, on s’occupe du reste.
-    </p>
-<div class="reveal" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
-<a class="btn" id="cta-wa">WhatsApp Direct</a>
-<a class="btn outline" href="#devis">Commencer aujourd’hui</a>
-</div>
-</div>
-</img></section>
+<section class="hero stay-front" aria-labelledby="stay-title">
+  <div class="container stay-grid">
+    <div class="stay-copy">
+      <p class="stay-kicker">Conciergerie Zenata · Séjours voyageurs</p>
+      <h1 id="stay-title">Un studio, une terrasse ou deux chambres à Zenata ?</h1>
+      <p>Comparez trois logements, puis vérifiez vos dates et le prix sur Airbnb.</p>
+      <a class="btn stay-primary" href="/sejour-zenata/?utm_source=site">Trouver un logement</a>
+      <p class="owners">Vous louez un bien ? <a href="simulateur.html">Estimer son potentiel locatif</a> · <a id="cta-wa" href="https://wa.me/212665889233">Contact propriétaires</a></p>
+    </div>
+    <figure class="stay-photo">
+      <img src="/sejour-zenata/media/les-arenes-salon.jpg" width="1440" height="1799" fetchpriority="high" alt="Salon des Arènes avec canapé vert et fenêtres ouvertes sur Zenata">
+      <figcaption>Les Arènes · salon du logement deux chambres</figcaption>
+    </figure>
+  </div>
+</section>
 <section class="section container reveal" id="services">
 <h2>Nos services <span style="color:var(--gold)">complets</span></h2>
-<div class="grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:14px">
+<div class="grid service-columns">
 <div class="card tilt"><h3>Optimisation Locative</h3><p class="muted">Tarification dynamique multi‑plateformes et calendrier synchronisé pour maximiser l’occupation.</p></div>
 <div class="card tilt"><h3>Expérience Invités</h3><p class="muted">Check‑in fluide, réponse rapide, livret d’accueil et assistance 24/7.</p></div>
 <div class="card tilt"><h3>Ménage &amp; Maintenance</h3><p class="muted">Nettoyage hôtelier, linge pro, maintenance préventive.</p></div>
@@ -541,7 +563,7 @@ h1.hero-title{font-size:clamp(36px,5vw,64px); line-height:1.06; letter-spacing:.
         <span class="pill">Biens en gestion</span>
         <h2>Des appartements visibles, propres et prêts à réserver.</h2>
       </div>
-      <p>Une vitrine concrète pour rassurer les propriétaires : chaque bien renvoie vers son annonce officielle, avec une présentation claire et premium.</p>
+      <div><p>Une vitrine des appartements en gestion. Pour un séjour, comparez nos logements et vérifiez vos dates sur Airbnb.</p><a class="btn outline" href="/sejour-zenata/?utm_source=site">Trouver un logement</a></div>
     </div>
     <div class="properties-grid" id="propertiesGrid" aria-live="polite"></div>
     <div class="properties-note">
@@ -687,7 +709,7 @@ h1.hero-title{font-size:clamp(36px,5vw,64px); line-height:1.06; letter-spacing:.
 <!------------------ Formulaire --------------------->
 <section class="section container reveal" id="contact">
 <h2>Prêt à commencer <span style="color:var(--gold)">votre succès</span> ?</h2>
-<div class="grid" style="display:grid;grid-template-columns:1.2fr .8fr;gap:18px">
+<div class="grid contact-columns">
 <form class="card" id="quoteForm">
 <div class="row">
 <div><label>Nom complet *</label><input name="name" required=""/></div>
